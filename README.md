@@ -1,4 +1,5 @@
-# Multi-agent research assistant
+# langgraph-durable-research-agents
+
 
 Ask a research question. A planner splits it into subtasks, researchers search the web for
 them in parallel, and a draft report is written. Along the way, **Jev** (TypeSafe's typed
@@ -48,7 +49,7 @@ flowchart TD
 
 ## What it looks like
 
-**Demo video:** [docs/demo/walkthrough.mp4](docs/demo/walkthrough.mp4) (107 s, no sound). It is
+**Demo video:** [https://github.com/zouravv/langgraph-durable-research-agents/blob/main/walkthrough.mp4) (107 s, no sound). It is
 a captioned slideshow of screenshots from one real run: Jev scoring sources, a rejection with
 feedback, a redraft, an API restart while the run waits, and the approval, then a LangSmith
 trace from a separate run and the measured numbers. The plan is in demo mode, as the page's
